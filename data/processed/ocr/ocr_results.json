@@ -1,0 +1,35 @@
+[
+    {
+        "image_index": 1,
+        "source": "image.docx",
+        "image_file": "/home/pb/Documents/AI-Engineering/day16_enterprise_rag_engine/data/processed/ocr/images/image_1.png",
+        "ocr_text_file": "/home/pb/Documents/AI-Engineering/day16_enterprise_rag_engine/data/processed/ocr/text/image_1.txt",
+        "width": 743,
+        "height": 527,
+        "characters": 768,
+        "words": 121,
+        "text": "7. Image Wrapping Mode Summary\nThe following table summarizes the six text wrapping modes demonstrated in this document:\n+\n[WrappingMode | Text Behavior _(| Common Use __| Section\nText above and Standard image Section 1\nbelow only insertion\nText wraps in Photos alongside text | Section 2\nrectangle around\nimage\nTight Text wraps closely to | Irregular shapes, Section 3\nimage contour cutouts\nimage backgrounds\nTop and Bottom Text above/below, Full-width images, Section 5\nnot beside banners\nIn Front of Text Image covers text Stamps, badges, Section 6\nbehind it overlays\nAfter replacing each placeholder with an actual image and applying the specified wrapping\nmode, this document will serve as a comprehensive test file for image handling in DOCX\ndocument processors."
+    },
+    {
+        "image_index": 2,
+        "source": "image.docx",
+        "image_file": "/home/pb/Documents/AI-Engineering/day16_enterprise_rag_engine/data/processed/ocr/images/image_2.png",
+        "ocr_text_file": "/home/pb/Documents/AI-Engineering/day16_enterprise_rag_engine/data/processed/ocr/text/image_2.txt",
+        "width": 723,
+        "height": 596,
+        "characters": 1202,
+        "words": 187,
+        "text": "2. Square Text Wrapping (Right-Aligned)\n\nThe following section demonstrates square text wrapping with the image aligned to the right\nmargin. In square wrapping, text flows around the image in a rectangular bounding box, leaving\na uniform gap between the text and all edges of\n\nthe image.\n\nLorem ipsum dolor sit amet, consectetur,\n\nadipiscing elit. Sed do eiusmod tempor incididunt\n\nut labore et dolore magna aliqua. Ut enim ad .\n\nminim veniam, quis.nostrud,exercitation ullamso. \\ (ne\nlaboris nisi ut aliquip ex ea commode consequat. =\nDuis aute irure dolor in reprehenderit in voluptate .\n\nvelit esse cillum dolore eu fugiat nulla pariatur. -\n\nExcepteur sint occaecat cupidatat non proident, S,\n\nsunt in culpa qui officia deserunt mollit anim id %\n\nest laborum. Curabitur pretium tincidunt lacus.\n\nNulla gravida orcia odio. Nullam varius, turpis et\n\ncommodo pharetra, est eros bibendum elit, nec\n\nluctus magna felis sollicitudin mauris.\n\nInteger in mauris eu. nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec\nlobortis risus a elit. Etiam, tempor. Ut ullamcorper, ligula ut dictum pharetra, nisi nunc fringilla\nmagna, in commodo elit erat nec turpis. Ut pharetra augue nec augue."
+    },
+    {
+        "image_index": 3,
+        "source": "image.docx",
+        "image_file": "/home/pb/Documents/AI-Engineering/day16_enterprise_rag_engine/data/processed/ocr/images/image_3.png",
+        "ocr_text_file": "/home/pb/Documents/AI-Engineering/day16_enterprise_rag_engine/data/processed/ocr/text/image_3.txt",
+        "width": 772,
+        "height": 783,
+        "characters": 659,
+        "words": 121,
+        "text": "This document demonstrates different image placement and text wrapping modes in a DOCK\nfile. It is designed for testing image extraction, layout rendering, and how document processors\nhandle mixed text-and-image content.\nEach image in this document uses a different text wrapping style to test the full range of image\nlayout options available in Word.\n1. Inline Image (Full Width)\nThe image below is inserted inline with text, taking up the full width of the content area. Inline\nimages behave like large characters — they sit on the text baseline and push surrounding text\nabove and below.\nJ , >\n——s -—_— ~~\n-— . A\nlig\n. > SSS ee. ‘ 3\nes 2S —\n< te _- om\n= SS"
+    }
+]

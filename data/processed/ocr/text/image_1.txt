@@ -1,0 +1,19 @@
+7. Image Wrapping Mode Summary
+The following table summarizes the six text wrapping modes demonstrated in this document:
++
+[WrappingMode | Text Behavior _(| Common Use __| Section
+Text above and Standard image Section 1
+below only insertion
+Text wraps in Photos alongside text | Section 2
+rectangle around
+image
+Tight Text wraps closely to | Irregular shapes, Section 3
+image contour cutouts
+image backgrounds
+Top and Bottom Text above/below, Full-width images, Section 5
+not beside banners
+In Front of Text Image covers text Stamps, badges, Section 6
+behind it overlays
+After replacing each placeholder with an actual image and applying the specified wrapping
+mode, this document will serve as a comprehensive test file for image handling in DOCX
+document processors.

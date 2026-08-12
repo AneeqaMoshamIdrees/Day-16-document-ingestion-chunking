@@ -1,0 +1,1802 @@
+[
+    {
+        "page": 1,
+        "pypdf": {
+            "characters": 511,
+            "words": 73,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 480,
+            "words": 73,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 2,
+        "pypdf": {
+            "characters": 2349,
+            "words": 287,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2228,
+            "words": 273,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 3,
+        "pypdf": {
+            "characters": 1385,
+            "words": 168,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1287,
+            "words": 167,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 4,
+        "pypdf": {
+            "characters": 581,
+            "words": 86,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 555,
+            "words": 86,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 5,
+        "pypdf": {
+            "characters": 306,
+            "words": 43,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 290,
+            "words": 43,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 6,
+        "pypdf": {
+            "characters": 2406,
+            "words": 365,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2347,
+            "words": 364,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 7,
+        "pypdf": {
+            "characters": 2399,
+            "words": 381,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2341,
+            "words": 379,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 8,
+        "pypdf": {
+            "characters": 3223,
+            "words": 508,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3141,
+            "words": 495,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 9,
+        "pypdf": {
+            "characters": 1882,
+            "words": 315,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1819,
+            "words": 312,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 10,
+        "pypdf": {
+            "characters": 2772,
+            "words": 476,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2705,
+            "words": 477,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 11,
+        "pypdf": {
+            "characters": 3072,
+            "words": 472,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3008,
+            "words": 469,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 12,
+        "pypdf": {
+            "characters": 1848,
+            "words": 283,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1796,
+            "words": 281,
+            "empty": false,
+            "table_count": 4,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 13,
+        "pypdf": {
+            "characters": 2372,
+            "words": 389,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2321,
+            "words": 386,
+            "empty": false,
+            "table_count": 3,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 14,
+        "pypdf": {
+            "characters": 2188,
+            "words": 376,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2135,
+            "words": 371,
+            "empty": false,
+            "table_count": 2,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 15,
+        "pypdf": {
+            "characters": 3057,
+            "words": 557,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2996,
+            "words": 555,
+            "empty": false,
+            "table_count": 3,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 16,
+        "pypdf": {
+            "characters": 2903,
+            "words": 494,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2847,
+            "words": 492,
+            "empty": false,
+            "table_count": 4,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 17,
+        "pypdf": {
+            "characters": 1854,
+            "words": 291,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1808,
+            "words": 289,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 18,
+        "pypdf": {
+            "characters": 1820,
+            "words": 270,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1767,
+            "words": 267,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 19,
+        "pypdf": {
+            "characters": 2757,
+            "words": 441,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2697,
+            "words": 436,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 20,
+        "pypdf": {
+            "characters": 3105,
+            "words": 472,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3041,
+            "words": 468,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 21,
+        "pypdf": {
+            "characters": 2563,
+            "words": 423,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2483,
+            "words": 419,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 22,
+        "pypdf": {
+            "characters": 2113,
+            "words": 384,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1885,
+            "words": 386,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 23,
+        "pypdf": {
+            "characters": 1457,
+            "words": 251,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1399,
+            "words": 251,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 24,
+        "pypdf": {
+            "characters": 841,
+            "words": 136,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 808,
+            "words": 136,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 25,
+        "pypdf": {
+            "characters": 1533,
+            "words": 220,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1483,
+            "words": 216,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 26,
+        "pypdf": {
+            "characters": 1452,
+            "words": 275,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1404,
+            "words": 273,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 27,
+        "pypdf": {
+            "characters": 2438,
+            "words": 414,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2376,
+            "words": 407,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 28,
+        "pypdf": {
+            "characters": 1547,
+            "words": 285,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1491,
+            "words": 282,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 29,
+        "pypdf": {
+            "characters": 1368,
+            "words": 201,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1321,
+            "words": 199,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 30,
+        "pypdf": {
+            "characters": 2913,
+            "words": 502,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2855,
+            "words": 503,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 31,
+        "pypdf": {
+            "characters": 1509,
+            "words": 274,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1452,
+            "words": 274,
+            "empty": false,
+            "table_count": 3,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 32,
+        "pypdf": {
+            "characters": 871,
+            "words": 148,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 810,
+            "words": 148,
+            "empty": false,
+            "table_count": 5,
+            "image_count": 6
+        }
+    },
+    {
+        "page": 33,
+        "pypdf": {
+            "characters": 2043,
+            "words": 333,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1990,
+            "words": 330,
+            "empty": false,
+            "table_count": 3,
+            "image_count": 4
+        }
+    },
+    {
+        "page": 34,
+        "pypdf": {
+            "characters": 1844,
+            "words": 311,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1802,
+            "words": 307,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 35,
+        "pypdf": {
+            "characters": 2748,
+            "words": 425,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2701,
+            "words": 420,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 36,
+        "pypdf": {
+            "characters": 2849,
+            "words": 448,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2793,
+            "words": 446,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 37,
+        "pypdf": {
+            "characters": 2460,
+            "words": 384,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2400,
+            "words": 378,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 38,
+        "pypdf": {
+            "characters": 1976,
+            "words": 303,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1927,
+            "words": 299,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 39,
+        "pypdf": {
+            "characters": 1632,
+            "words": 260,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1590,
+            "words": 259,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 40,
+        "pypdf": {
+            "characters": 1311,
+            "words": 202,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1266,
+            "words": 201,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 41,
+        "pypdf": {
+            "characters": 1367,
+            "words": 202,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1324,
+            "words": 205,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 42,
+        "pypdf": {
+            "characters": 1458,
+            "words": 239,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1403,
+            "words": 247,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 43,
+        "pypdf": {
+            "characters": 2291,
+            "words": 355,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2237,
+            "words": 358,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 44,
+        "pypdf": {
+            "characters": 2860,
+            "words": 434,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2808,
+            "words": 437,
+            "empty": false,
+            "table_count": 2,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 45,
+        "pypdf": {
+            "characters": 2170,
+            "words": 310,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2138,
+            "words": 333,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 46,
+        "pypdf": {
+            "characters": 1158,
+            "words": 168,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1114,
+            "words": 168,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 47,
+        "pypdf": {
+            "characters": 2263,
+            "words": 365,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2190,
+            "words": 361,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 48,
+        "pypdf": {
+            "characters": 2838,
+            "words": 441,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2773,
+            "words": 436,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 49,
+        "pypdf": {
+            "characters": 3110,
+            "words": 504,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3038,
+            "words": 496,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 50,
+        "pypdf": {
+            "characters": 1673,
+            "words": 270,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1618,
+            "words": 279,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 4
+        }
+    },
+    {
+        "page": 51,
+        "pypdf": {
+            "characters": 2671,
+            "words": 427,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2624,
+            "words": 428,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 52,
+        "pypdf": {
+            "characters": 3444,
+            "words": 584,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3380,
+            "words": 589,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 53,
+        "pypdf": {
+            "characters": 2540,
+            "words": 406,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2512,
+            "words": 426,
+            "empty": false,
+            "table_count": 4,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 54,
+        "pypdf": {
+            "characters": 1762,
+            "words": 302,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1722,
+            "words": 299,
+            "empty": false,
+            "table_count": 2,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 55,
+        "pypdf": {
+            "characters": 1994,
+            "words": 338,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1955,
+            "words": 336,
+            "empty": false,
+            "table_count": 6,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 56,
+        "pypdf": {
+            "characters": 982,
+            "words": 163,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 921,
+            "words": 163,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 57,
+        "pypdf": {
+            "characters": 452,
+            "words": 80,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 430,
+            "words": 80,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 58,
+        "pypdf": {
+            "characters": 2193,
+            "words": 348,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2141,
+            "words": 346,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 59,
+        "pypdf": {
+            "characters": 1356,
+            "words": 209,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1326,
+            "words": 209,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 60,
+        "pypdf": {
+            "characters": 1781,
+            "words": 266,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1741,
+            "words": 265,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 61,
+        "pypdf": {
+            "characters": 2553,
+            "words": 384,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2497,
+            "words": 384,
+            "empty": false,
+            "table_count": 1,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 62,
+        "pypdf": {
+            "characters": 1515,
+            "words": 267,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1462,
+            "words": 267,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 63,
+        "pypdf": {
+            "characters": 1416,
+            "words": 223,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1350,
+            "words": 222,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 64,
+        "pypdf": {
+            "characters": 650,
+            "words": 67,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 552,
+            "words": 65,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 65,
+        "pypdf": {
+            "characters": 1697,
+            "words": 240,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1650,
+            "words": 236,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 66,
+        "pypdf": {
+            "characters": 1498,
+            "words": 239,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1458,
+            "words": 242,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 67,
+        "pypdf": {
+            "characters": 1364,
+            "words": 238,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1284,
+            "words": 238,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 4
+        }
+    },
+    {
+        "page": 68,
+        "pypdf": {
+            "characters": 2530,
+            "words": 436,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2486,
+            "words": 446,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 69,
+        "pypdf": {
+            "characters": 2892,
+            "words": 491,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2838,
+            "words": 494,
+            "empty": false,
+            "table_count": 2,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 70,
+        "pypdf": {
+            "characters": 2504,
+            "words": 470,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2437,
+            "words": 474,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 71,
+        "pypdf": {
+            "characters": 3272,
+            "words": 556,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3214,
+            "words": 557,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 72,
+        "pypdf": {
+            "characters": 1422,
+            "words": 226,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1382,
+            "words": 224,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 73,
+        "pypdf": {
+            "characters": 2580,
+            "words": 468,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2536,
+            "words": 467,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 74,
+        "pypdf": {
+            "characters": 2345,
+            "words": 413,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2291,
+            "words": 410,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 75,
+        "pypdf": {
+            "characters": 1265,
+            "words": 198,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1229,
+            "words": 197,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 76,
+        "pypdf": {
+            "characters": 2644,
+            "words": 467,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2596,
+            "words": 486,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 77,
+        "pypdf": {
+            "characters": 2104,
+            "words": 383,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2058,
+            "words": 383,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 78,
+        "pypdf": {
+            "characters": 2650,
+            "words": 442,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2593,
+            "words": 440,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 79,
+        "pypdf": {
+            "characters": 2332,
+            "words": 414,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2277,
+            "words": 419,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 80,
+        "pypdf": {
+            "characters": 2867,
+            "words": 485,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2805,
+            "words": 482,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 81,
+        "pypdf": {
+            "characters": 2111,
+            "words": 350,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2051,
+            "words": 339,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 82,
+        "pypdf": {
+            "characters": 2825,
+            "words": 515,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2773,
+            "words": 510,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 83,
+        "pypdf": {
+            "characters": 1693,
+            "words": 284,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1646,
+            "words": 280,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 84,
+        "pypdf": {
+            "characters": 503,
+            "words": 85,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 483,
+            "words": 84,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 85,
+        "pypdf": {
+            "characters": 1830,
+            "words": 321,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1791,
+            "words": 314,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 86,
+        "pypdf": {
+            "characters": 1065,
+            "words": 201,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1031,
+            "words": 196,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 87,
+        "pypdf": {
+            "characters": 766,
+            "words": 148,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 734,
+            "words": 145,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 88,
+        "pypdf": {
+            "characters": 2844,
+            "words": 509,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2787,
+            "words": 502,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 89,
+        "pypdf": {
+            "characters": 2945,
+            "words": 514,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2888,
+            "words": 506,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 90,
+        "pypdf": {
+            "characters": 2643,
+            "words": 430,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2574,
+            "words": 425,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 91,
+        "pypdf": {
+            "characters": 2217,
+            "words": 351,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2158,
+            "words": 346,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 92,
+        "pypdf": {
+            "characters": 1898,
+            "words": 334,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1834,
+            "words": 334,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 93,
+        "pypdf": {
+            "characters": 1149,
+            "words": 191,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1107,
+            "words": 188,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 94,
+        "pypdf": {
+            "characters": 1322,
+            "words": 226,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1274,
+            "words": 226,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 95,
+        "pypdf": {
+            "characters": 720,
+            "words": 115,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 667,
+            "words": 115,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 4
+        }
+    },
+    {
+        "page": 96,
+        "pypdf": {
+            "characters": 1219,
+            "words": 205,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1169,
+            "words": 204,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 97,
+        "pypdf": {
+            "characters": 22,
+            "words": 1,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2,
+            "words": 1,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 5
+        }
+    },
+    {
+        "page": 98,
+        "pypdf": {
+            "characters": 2029,
+            "words": 323,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1971,
+            "words": 320,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 99,
+        "pypdf": {
+            "characters": 1856,
+            "words": 306,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1784,
+            "words": 303,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 100,
+        "pypdf": {
+            "characters": 963,
+            "words": 167,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 906,
+            "words": 167,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 5
+        }
+    },
+    {
+        "page": 101,
+        "pypdf": {
+            "characters": 1199,
+            "words": 193,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1156,
+            "words": 192,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 102,
+        "pypdf": {
+            "characters": 1861,
+            "words": 332,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1812,
+            "words": 332,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 103,
+        "pypdf": {
+            "characters": 1089,
+            "words": 178,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1034,
+            "words": 178,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 7
+        }
+    },
+    {
+        "page": 104,
+        "pypdf": {
+            "characters": 825,
+            "words": 115,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 736,
+            "words": 115,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 105,
+        "pypdf": {
+            "characters": 2603,
+            "words": 390,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2560,
+            "words": 386,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 106,
+        "pypdf": {
+            "characters": 1584,
+            "words": 235,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1551,
+            "words": 233,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 107,
+        "pypdf": {
+            "characters": 2971,
+            "words": 474,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2870,
+            "words": 469,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 108,
+        "pypdf": {
+            "characters": 3009,
+            "words": 489,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2955,
+            "words": 481,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 109,
+        "pypdf": {
+            "characters": 2312,
+            "words": 363,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2264,
+            "words": 360,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 110,
+        "pypdf": {
+            "characters": 3438,
+            "words": 545,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3374,
+            "words": 550,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 111,
+        "pypdf": {
+            "characters": 1379,
+            "words": 217,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1327,
+            "words": 217,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 5
+        }
+    },
+    {
+        "page": 112,
+        "pypdf": {
+            "characters": 3908,
+            "words": 620,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3841,
+            "words": 612,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 113,
+        "pypdf": {
+            "characters": 2808,
+            "words": 475,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2760,
+            "words": 472,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 2
+        }
+    },
+    {
+        "page": 114,
+        "pypdf": {
+            "characters": 3002,
+            "words": 487,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2945,
+            "words": 490,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 3
+        }
+    },
+    {
+        "page": 115,
+        "pypdf": {
+            "characters": 2027,
+            "words": 318,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1987,
+            "words": 315,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 116,
+        "pypdf": {
+            "characters": 1133,
+            "words": 179,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 1107,
+            "words": 178,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 117,
+        "pypdf": {
+            "characters": 2440,
+            "words": 432,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2387,
+            "words": 429,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 1
+        }
+    },
+    {
+        "page": 118,
+        "pypdf": {
+            "characters": 4182,
+            "words": 648,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 4115,
+            "words": 638,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 119,
+        "pypdf": {
+            "characters": 4028,
+            "words": 604,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 3964,
+            "words": 593,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    },
+    {
+        "page": 120,
+        "pypdf": {
+            "characters": 2582,
+            "words": 382,
+            "empty": false
+        },
+        "pdfplumber": {
+            "characters": 2533,
+            "words": 371,
+            "empty": false,
+            "table_count": 0,
+            "image_count": 0
+        }
+    }
+]

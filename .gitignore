@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv16/
+.env/
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# API keys / credentials
+*.pem
+*.key
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw documents
+data/raw/*.pdf
+data/raw/*.docx
+data/raw/*.doc
+data/raw/*.pptx
+data/raw/*.xlsx
+
+# OCR generated images
+data/processed/docx_ocr/images/
+
+# Temporary OCR files
+data/processed/docx_ocr/text/
+
+# Temporary / generated files
+*.tmp
+*.temp
+
+# Git backup
+.git_backup/

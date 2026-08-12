@@ -1,0 +1,17 @@
+This document demonstrates different image placement and text wrapping modes in a DOCK
+file. It is designed for testing image extraction, layout rendering, and how document processors
+handle mixed text-and-image content.
+Each image in this document uses a different text wrapping style to test the full range of image
+layout options available in Word.
+1. Inline Image (Full Width)
+The image below is inserted inline with text, taking up the full width of the content area. Inline
+images behave like large characters — they sit on the text baseline and push surrounding text
+above and below.
+J , >
+——s -—_— ~~
+-— . A
+lig
+. > SSS ee. ‘ 3
+es 2S —
+< te _- om
+= SS

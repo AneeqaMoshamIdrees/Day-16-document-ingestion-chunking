@@ -1,0 +1,998 @@
+[
+    {
+        "text": "Demonstration of DOCX support in calibre",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 0,
+            "paragraph_index": 0,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "This document demonstrates the ability of the calibre DOCX Input plugin to convert the various typographic features in a Microsoft Word (2007 and newer) document. Convert this document to a modern ebook format, such as AZW3 for Kindles or EPUB for other ebook readers, to see it in action.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 1,
+            "paragraph_index": 1,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "There is support for images, tables, lists, footnotes, endnotes, links, dropcaps and various types of text and paragraph level formatting.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 2,
+            "paragraph_index": 2,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "To see the DOCX conversion in action, simply add this file to calibre using the “Add Books” button and then click “Convert”.  Set the output format in the top right corner of the conversion dialog to EPUB or AZW3 and click “OK”.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 3,
+            "paragraph_index": 3,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Text Formatting",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 4,
+            "paragraph_index": 5,
+            "section_heading": "Text Formatting",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Inline formatting",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 5,
+            "paragraph_index": 6,
+            "section_heading": "Inline formatting",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Here, we demonstrate various types of inline text formatting and the use of embedded fonts.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 6,
+            "paragraph_index": 7,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Here is some bold, italic, bold-italic, underlined and struck out  text. Then, we have a superscript and a subscript. Now we see some red, green and blue text. Some text with a yellow highlight. Some text in a box. Some text in inverse video.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 7,
+            "paragraph_index": 8,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "A paragraph with styled text: subtle emphasis  followed by strong text and intense emphasis. This paragraph uses document wide styles for styling rather than inline text properties as demonstrated in the previous paragraph — calibre can handle both with equal ease.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 8,
+            "paragraph_index": 9,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Fun with fonts",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 9,
+            "paragraph_index": 10,
+            "section_heading": "Fun with fonts",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "This document has embedded the Ubuntu font family. The body text is in the Ubuntu typeface, here is some text in the Ubuntu Mono typeface, notice how every letter has the same width, even i and m. Every embedded font will automatically be embedded in the output ebook during conversion.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 10,
+            "paragraph_index": 11,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Paragraph level formatting",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 11,
+            "paragraph_index": 12,
+            "section_heading": "Paragraph level formatting",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "You can do crazy things with paragraphs, if the urge strikes you. For instance this paragraph is right aligned and has a right border. It has also been given a light gray background.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 12,
+            "paragraph_index": 13,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "For the lovers of poetry amongst you, paragraphs with hanging indents, like this often come in handy. You can use hanging indents to ensure that a line of poetry retains its individual identity as a line even when the screen is  too narrow to display it as a single line. Not only does this paragraph have a hanging indent, it is also has an extra top margin, setting it apart from the preceding paragraph.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 13,
+            "paragraph_index": 14,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Tables",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 14,
+            "paragraph_index": 15,
+            "section_heading": "Tables",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Tables in Word can vary from the extremely simple to the extremely complex. calibre tries to do its best when converting tables. While you may run into trouble with the occasional table, the vast majority of common cases should be converted very well, as demonstrated in this section. Note that for optimum results, when creating tables in Word, you should set their widths using percentages, rather than absolute units.  To the left of this paragraph is a floating two column table with a nice green border and header row.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 15,
+            "paragraph_index": 16,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Now let’s look at a fancier table—one with alternating row colors and partial borders. This table is stretched out to take 100% of the available width.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 16,
+            "paragraph_index": 17,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Next, we see a table with special formatting in various locations. Notice how the formatting for the header row and sub header rows is preserved.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 17,
+            "paragraph_index": 19,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Source: Fictitious data, for illustration purposes only",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 18,
+            "paragraph_index": 20,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Next, we have something a little more complex, a nested table, i.e. a table inside another table. Additionally, the inner table has some of its cells merged. The table is displayed horizontally centered.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 19,
+            "paragraph_index": 21,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "We end with a fancy calendar, note how much of the original formatting is preserved. Note that this table will only display correctly on relatively wide screens. In general, very wide tables or tables whose cells have fixed width requirements don’t fare well in ebooks.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 20,
+            "paragraph_index": 23,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Structural Elements",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 21,
+            "paragraph_index": 24,
+            "section_heading": "Structural Elements",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Miscellaneous structural elements you can add to your document, like footnotes, endnotes, dropcaps and the like.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 22,
+            "paragraph_index": 25,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Footnotes & Endnotes",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 23,
+            "paragraph_index": 26,
+            "section_heading": "Footnotes & Endnotes",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Footnotes and endnotes are automatically recognized and both are converted to endnotes, with backlinks for maximum ease of use in ebook devices.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 24,
+            "paragraph_index": 27,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Dropcaps",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 25,
+            "paragraph_index": 28,
+            "section_heading": "Dropcaps",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "D",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 26,
+            "paragraph_index": 29,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "rop caps are used to emphasize the leading paragraph at the start of a section. In Word it is possible to specify how many lines of text a drop-cap should use. Because of limitations in ebook technology, this is not possible when converting.  Instead, the converted drop cap will use font size and line height to simulate the effect as well as possible. While not as good as the original, the result is usually tolerable. This paragraph has a “D” dropcap set to occupy three lines of text with a font size of 58.5 pts. Depending on the screen width and capabilities of the device you view the book on, this dropcap can look anything from perfect to ugly.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 27,
+            "paragraph_index": 30,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Links",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 28,
+            "paragraph_index": 31,
+            "section_heading": "Links",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Two kinds of links are possible, those that refer to an external website and those that refer to locations inside the document itself. Both are supported by calibre. For example, here is a link pointing to the calibre download page. Then we have a link that points back to the section on paragraph level formatting in this document.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 29,
+            "paragraph_index": 32,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Table of Contents",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 30,
+            "paragraph_index": 33,
+            "section_heading": "Table of Contents",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "There are two approaches that calibre takes when generating a Table of Contents. The first is if the Word document has a Table of Contents itself. Provided that the Table of Contents uses hyperlinks, calibre will automatically use it. The levels of the Table of Contents are identified by their left indent, so if you want the ebook to have a multi-level Table of Contents, make sure you create a properly indented Table of Contents in Word.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 31,
+            "paragraph_index": 34,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "If no Table of Contents is found in the document, then a table of contents is automatically generated from the headings in the document. A heading is identified as something that has the Heading 1 or Heading 2, etc. style applied to it. These headings are turned into a Table of Contents with Heading 1 being the topmost level, Heading 2 the second level and so on.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 32,
+            "paragraph_index": 35,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "You can see the Table of Contents created by calibre by clicking the Table of Contents button in whatever viewer you are using to view the converted ebook.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 33,
+            "paragraph_index": 36,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Demonstration of DOCX support in calibre\t1",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 34,
+            "paragraph_index": 37,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Text Formatting\t2",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 35,
+            "paragraph_index": 38,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Inline formatting\t2",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 36,
+            "paragraph_index": 39,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Fun with fonts\t2",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 37,
+            "paragraph_index": 40,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Paragraph level formatting\t2",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 38,
+            "paragraph_index": 41,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Tables\t3",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 39,
+            "paragraph_index": 42,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Structural Elements\t5",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 40,
+            "paragraph_index": 43,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Footnotes & Endnotes\t5",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 41,
+            "paragraph_index": 44,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Dropcaps\t5",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 42,
+            "paragraph_index": 45,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Links\t5",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 43,
+            "paragraph_index": 46,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Table of Contents\t5",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 44,
+            "paragraph_index": 47,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Images\t7",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 45,
+            "paragraph_index": 48,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Lists\t8",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 46,
+            "paragraph_index": 49,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Bulleted List\t8",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 47,
+            "paragraph_index": 50,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Numbered List\t8",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 48,
+            "paragraph_index": 51,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Multi-level Lists\t8",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 49,
+            "paragraph_index": 52,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Continued Lists\t8",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 50,
+            "paragraph_index": 53,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Images",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 51,
+            "paragraph_index": 56,
+            "section_heading": "Images",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Images can be of three main types. Inline images are images that are part of the normal text flow, like this image of a green dot . Inline images do not cause breaks in the text and are usually small in size. The next category of image is a floating image, one that “floats “ on the page and is surrounded by text. Word supports more types of floating images than are possible with current ebook technology, so the conversion maps floating images to simple left and right floats, as you can see with the left and right arrow images on the sides of this paragraph.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 52,
+            "paragraph_index": 57,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "The final type of image is a “block” image, one that becomes a paragraph on its own and has no text on either side. Below is a centered green dot.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 53,
+            "paragraph_index": 58,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Centered images like this are useful for large pictures that should be a focus of attention.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 54,
+            "paragraph_index": 59,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Generally, it is not possible to translate the exact positioning of images from a Word document to an ebook. That is because in Word, image positioning is specified in absolute units from the page boundaries.  There is no analogous technology in ebooks, so the conversion will usually end up placing the image either centered or floating close to the point in the text where it was inserted, not necessarily where it appears on the page in Word.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 55,
+            "paragraph_index": 60,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Lists",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 56,
+            "paragraph_index": 61,
+            "section_heading": "Lists",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "All types of lists are supported by the conversion, with the exception of lists that use fancy bullets, these get converted to regular bullets.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 57,
+            "paragraph_index": 62,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Bulleted List",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 58,
+            "paragraph_index": 63,
+            "section_heading": "Bulleted List",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "One",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 59,
+            "paragraph_index": 64,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Two",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 60,
+            "paragraph_index": 65,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Numbered List",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 61,
+            "paragraph_index": 66,
+            "section_heading": "Numbered List",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "One, with a very long line to demonstrate that the hanging indent for the list is working correctly",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 62,
+            "paragraph_index": 67,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Two",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 63,
+            "paragraph_index": 68,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Multi-level Lists",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 64,
+            "paragraph_index": 69,
+            "section_heading": "Multi-level Lists",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "One",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 65,
+            "paragraph_index": 70,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Two",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 66,
+            "paragraph_index": 71,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Three",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 67,
+            "paragraph_index": 72,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Four with a very long line to demonstrate that the hanging indent for the list is working correctly.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 68,
+            "paragraph_index": 73,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Five",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 69,
+            "paragraph_index": 74,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Six",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 70,
+            "paragraph_index": 75,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "A Multi-level list with bullets:",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 71,
+            "paragraph_index": 76,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "One",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 72,
+            "paragraph_index": 77,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Two",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 73,
+            "paragraph_index": 78,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "This bullet uses an image as the bullet item",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 74,
+            "paragraph_index": 79,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Four",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 75,
+            "paragraph_index": 80,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Five",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 76,
+            "paragraph_index": 81,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Continued Lists",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 77,
+            "paragraph_index": 82,
+            "section_heading": "Continued Lists",
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "One",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 78,
+            "paragraph_index": 83,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Two",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 79,
+            "paragraph_index": 84,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "An interruption in our regularly scheduled listing, for this essential and very relevant public service announcement.",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 80,
+            "paragraph_index": 85,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "We now resume our normal programming",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 81,
+            "paragraph_index": 86,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    },
+    {
+        "text": "Four",
+        "metadata": {
+            "source": "sample1.docx",
+            "page_number": null,
+            "chunk_index": 82,
+            "paragraph_index": 87,
+            "section_heading": null,
+            "chunking_strategy": "fixed_size",
+            "document_type": "docx"
+        }
+    }
+]

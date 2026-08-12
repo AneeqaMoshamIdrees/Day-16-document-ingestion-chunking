@@ -1,0 +1,89 @@
+
+======================================================================
+IMAGE 1
+======================================================================
+
+7. Image Wrapping Mode Summary
+The following table summarizes the six text wrapping modes demonstrated in this document:
++
+[WrappingMode | Text Behavior _(| Common Use __| Section
+Text above and Standard image Section 1
+below only insertion
+Text wraps in Photos alongside text | Section 2
+rectangle around
+image
+Tight Text wraps closely to | Irregular shapes, Section 3
+image contour cutouts
+image backgrounds
+Top and Bottom Text above/below, Full-width images, Section 5
+not beside banners
+In Front of Text Image covers text Stamps, badges, Section 6
+behind it overlays
+After replacing each placeholder with an actual image and applying the specified wrapping
+mode, this document will serve as a comprehensive test file for image handling in DOCX
+document processors.
+
+
+======================================================================
+IMAGE 2
+======================================================================
+
+2. Square Text Wrapping (Right-Aligned)
+
+The following section demonstrates square text wrapping with the image aligned to the right
+margin. In square wrapping, text flows around the image in a rectangular bounding box, leaving
+a uniform gap between the text and all edges of
+
+the image.
+
+Lorem ipsum dolor sit amet, consectetur,
+
+adipiscing elit. Sed do eiusmod tempor incididunt
+
+ut labore et dolore magna aliqua. Ut enim ad .
+
+minim veniam, quis.nostrud,exercitation ullamso. \ (ne
+laboris nisi ut aliquip ex ea commode consequat. =
+Duis aute irure dolor in reprehenderit in voluptate .
+
+velit esse cillum dolore eu fugiat nulla pariatur. -
+
+Excepteur sint occaecat cupidatat non proident, S,
+
+sunt in culpa qui officia deserunt mollit anim id %
+
+est laborum. Curabitur pretium tincidunt lacus.
+
+Nulla gravida orcia odio. Nullam varius, turpis et
+
+commodo pharetra, est eros bibendum elit, nec
+
+luctus magna felis sollicitudin mauris.
+
+Integer in mauris eu. nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec
+lobortis risus a elit. Etiam, tempor. Ut ullamcorper, ligula ut dictum pharetra, nisi nunc fringilla
+magna, in commodo elit erat nec turpis. Ut pharetra augue nec augue.
+
+
+======================================================================
+IMAGE 3
+======================================================================
+
+This document demonstrates different image placement and text wrapping modes in a DOCK
+file. It is designed for testing image extraction, layout rendering, and how document processors
+handle mixed text-and-image content.
+Each image in this document uses a different text wrapping style to test the full range of image
+layout options available in Word.
+1. Inline Image (Full Width)
+The image below is inserted inline with text, taking up the full width of the content area. Inline
+images behave like large characters — they sit on the text baseline and push surrounding text
+above and below.
+J , >
+——s -—_— ~~
+-— . A
+lig
+. > SSS ee. ‘ 3
+es 2S —
+< te _- om
+= SS
+
